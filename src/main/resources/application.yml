@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: movie-review-system
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/movie-review-system
+    username: root
+    password: Pratham1*
+
+  jpa:
+    hibernate:
+      ddl-auto: update # check other values and understand what they do
+      show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
